@@ -1,0 +1,19 @@
+.icons-tech{
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+}
+
+.icons-tech img {
+    width: 10em;
+}
+.icons-tech img:hover{
+    animation-name: icons-turn;
+    animation-duration: 1s;
+}
+
+@keyframes icons-turn {
+    to {
+        rotate: 10deg
+    }
+}

@@ -1,0 +1,12 @@
+.nav-bar-container {
+    display: flex;
+    flex-direction: row;
+    margin-left: 4em;
+}h1 {
+    margin: 20px;
+}
+.nav-bar-container h1:hover {
+    color: #EEC6CA;
+    transform: skewX(10deg);
+    text-shadow: 4px 1px 10px white;
+}

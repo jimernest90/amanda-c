@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+SAS:wght@100..400&family=Roboto+Slab:wght@100..900&display=swap');
+
+* {
+    background-color: #FFE3E8;
+    
+}
+.profile-container{
+    display: flex;
+    flex-direction: column;
+}
+.first-name-div {
+    display: flex;
+    margin-left: 4em;
+}
+.playwrite-de-sas-curly {
+  font-family: "Playwrite DE SAS", cursive;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+.hidden-div{
+    animation-name: reveal;
+    animation-duration: 5s infinite;
+    color: #FFB7C3;
+    transform: skew(30deg) rotate(25deg);
+}
+
+@keyframes reveal {
+    10% {
+        visibility: hidden;
+    }
+    100% {
+        visibility: hidden;
+    }
+    
+}
